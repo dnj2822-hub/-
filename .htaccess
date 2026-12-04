@@ -1,0 +1,10 @@
+DirectoryIndex index.html index.htm
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# 옛 워드프레스 페이지/게시판 주소(?page_id=...)는 410(Gone)으로 응답해
+# 스팸 글이 검색엔진에서 빠르게 사라지도록 한다.
+RewriteCond %{QUERY_STRING} page_id= [NC]
+RewriteRule ^$ - [G,L]
+</IfModule>
