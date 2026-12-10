@@ -319,6 +319,35 @@ ul{margin:0;padding:0}
 .voice p{font-size:15px;color:var(--ink);line-height:1.8;margin-bottom:18px;letter-spacing:-.02em}
 .voice span{font-size:13px;color:var(--ink3);margin-top:auto}
 
+/* ---------- 고용24 수강평 신뢰 섹션 ---------- */
+.proof{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  background:#fff;border:1px solid var(--line);border-radius:3px;overflow:hidden;box-shadow:var(--shadow-sm);
+}
+.proof__stat{padding:26px 24px 24px;border-right:1px solid var(--line);display:flex;flex-direction:column}
+.proof__stat:last-child{border-right:0}
+.proof__stat em{font-style:normal;font-family:var(--serif);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-dark)}
+.proof__stat b{font-size:31px;font-weight:800;letter-spacing:-.045em;color:var(--ink);line-height:1.25;margin-top:2px}
+.proof__stat b span{font-size:14px;font-weight:700;color:var(--ink3);letter-spacing:0;margin-left:2px}
+.proof__stat>span{font-size:12.5px;color:var(--ink3);line-height:1.65;margin-top:8px;letter-spacing:0}
+.voice__src{
+  display:flex;flex-wrap:wrap;align-items:center;gap:8px;
+  margin-top:auto;padding-top:16px;border-top:1px solid var(--line);
+}
+.voice__src b{font-size:12px;font-weight:800;letter-spacing:.02em;color:var(--teal-ink)}
+.voice__src span{font-size:12px;color:var(--ink3);margin:0}
+.voice__src b::after{content:"";display:inline-block;width:3px;height:3px;border-radius:50%;background:var(--teal-light);margin-left:8px;vertical-align:middle}
+.proof__foot{margin-top:24px;max-width:900px}
+.eyebrow--ko{letter-spacing:.08em;text-transform:none}
+#reviews{scroll-margin-top:96px}
+.proof__tie{font-size:14px;color:var(--ink2);line-height:1.8;margin:0}
+.proof__tie--band{
+  margin:26px 0 0;padding:22px 24px;background:#fff;border:1px solid var(--line-2);border-left:3px solid var(--teal);
+  border-radius:0 3px 3px 0;box-shadow:var(--shadow-sm);
+}
+.proof__tie--band .more{font-size:13.5px;margin-left:6px}
+.proof__actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+
 /* ---------- 오시는 길 ---------- */
 .visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:stretch}
 .visit__info{background:#fff;border:1px solid var(--line);border-radius:3px;padding:36px 34px}
@@ -471,6 +500,14 @@ td:first-child{color:var(--ink);font-weight:700;white-space:nowrap}
   .award__sub{width:64%;right:0}
   .award__quote{padding:20px 22px;font-size:14px}
   .voices{grid-template-columns:1fr}
+  .proof{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof__stat{padding:20px 18px;border-bottom:1px solid var(--line)}
+  .proof__stat:nth-child(2n){border-right:0}
+  .proof__stat:nth-last-child(-n+2){border-bottom:0}
+  .proof__stat b{font-size:26px}
+  .proof__stat>span{font-size:11.5px}
+  .proof__tie--band{padding:20px 18px}
+  .proof__actions .btn{width:100%}
   .visit{grid-template-columns:1fr}
   .visit__route{padding:28px 24px;order:-1}
   .visit__route .btn{flex:1}
