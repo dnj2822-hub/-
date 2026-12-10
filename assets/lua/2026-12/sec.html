@@ -1,0 +1,164 @@
+/* ===== 루아 홈 · 수업 현장 갤러리 + 칼럼·인사이트 (시안 2026-12-10) ===== */
+.lua .lg-hd{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.lua .lg-hd .lead{margin:14px 0 0}
+.lua .lg-gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
+.lua .lg-i{position:relative;display:block;padding:0;border:0;background:var(--panel);border-radius:2px;overflow:hidden;cursor:zoom-in;aspect-ratio:1}
+.lua .lg-i img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.lua .lg-i:hover img,.lua .lg-i:focus-visible img{transform:scale(1.045)}
+.lua .lg-i.big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto;min-height:0}
+.lua .lg-i .cap{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 12px;text-align:left;
+  background:linear-gradient(0deg,rgba(17,99,110,.72),rgba(17,99,110,0));color:#fff;
+  font:600 13px/1.5 var(--body);letter-spacing:.01em;opacity:0;transform:translateY(6px);transition:.35s}
+.lua .lg-i.big .cap{opacity:1;transform:none;font-size:14px;padding:34px 20px 16px}
+.lua .lg-i:hover .cap,.lua .lg-i:focus-visible .cap{opacity:1;transform:none}
+.lua .lg-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:22px;
+  padding-top:18px;border-top:1px solid var(--line)}
+.lua .lg-foot p{margin:0;font-size:13.5px;color:var(--muted)}
+.lua .lg-foot p b{color:var(--cocoa);font-weight:600}
+
+/* 칼럼 카드 */
+.lua .lg-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:30px}
+.lua .lg-col{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:var(--surface);
+  border:1px solid var(--line);overflow:hidden;transition:border-color .3s,transform .3s}
+.lua .lg-col:hover{border-color:var(--gold);transform:translateY(-3px)}
+.lua .lg-col figure{margin:0;aspect-ratio:16/11;overflow:hidden;background:var(--panel)}
+.lua .lg-col img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.lua .lg-col:hover img{transform:scale(1.04)}
+.lua .lg-col figure.cover{margin:0;aspect-ratio:16/11;background:linear-gradient(155deg,#EAF4F6 0%,#F6FBFB 55%,#E4F1F3 100%);
+  border-bottom:1px solid var(--line);display:grid;align-content:center;justify-items:center;gap:10px;padding:18px 16px;position:relative}
+.lua .lg-col figure.cover .mk{position:absolute;top:4px;left:12px;font-family:var(--serif-en);font-size:44px;line-height:1;color:#BFE0E5}
+.lua .lg-col figure.cover .lines{display:grid;gap:6px;text-align:center}
+.lua .lg-col figure.cover .lines i{font-style:normal;font-family:var(--display);font-size:15px;line-height:1.45;color:var(--deep);letter-spacing:-.01em}
+.lua .lg-col figure.cover .cnote{font-size:11px;letter-spacing:.1em;color:var(--muted)}
+.lua .lg-col .body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.lua .lg-col .tag{font-size:11.5px;letter-spacing:.06em;color:var(--cocoa);border:1px solid var(--gold-soft);
+  background:var(--panel);padding:3px 9px;border-radius:999px;align-self:flex-start;font-weight:600}
+.lua .lg-col h3{font-size:17px;line-height:1.45;letter-spacing:-.01em}
+.lua .lg-col p{margin:0;font-size:13.5px;line-height:1.65;color:var(--muted);
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.lua .lg-col .go{margin-top:auto;padding-top:10px;font:600 13px var(--body);color:var(--cocoa)}
+.lua .lg-col .go::after{content:" →"}
+.lua .lg-more{display:flex;justify-content:center;margin-top:30px}
+
+/* 라이트박스 */
+.lua .lg-lb{position:fixed;inset:0;z-index:9999;display:none;place-items:center;background:#0B1B1F;padding:20px}
+.lua .lg-lb.open{display:grid}
+.lua .lg-lb figure{margin:0;max-width:min(1080px,92vw);display:grid;gap:12px;justify-items:center}
+.lua .lg-lb img{max-width:100%;max-height:78vh;object-fit:contain;border-radius:2px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.lua .lg-lb figcaption{color:#fff;font-size:14px;text-align:center;line-height:1.6;max-width:60ch}
+.lua .lg-lb figcaption a{color:#9FDCE5;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.lua .lg-lb .num{font:600 12px var(--body);letter-spacing:.16em;color:#9FDCE5}
+.lua .lg-lb button{position:absolute;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);color:#fff;
+  width:46px;height:46px;border-radius:50%;font-size:22px;line-height:1;cursor:pointer}
+.lua .lg-lb button:hover{background:rgba(255,255,255,.28)}
+.lua .lg-lb .x{top:18px;right:18px}
+.lua .lg-lb .p{left:18px;top:50%;transform:translateY(-50%)}
+.lua .lg-lb .n{right:18px;top:50%;transform:translateY(-50%)}
+@media (max-width:900px){
+  .lua .lg-cols{grid-template-columns:repeat(2,1fr);gap:16px}
+}
+@media (max-width:720px){
+  .lua .lg-gal{grid-template-columns:repeat(2,1fr);gap:9px}
+  .lua .lg-i.big{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}
+  .lua .lg-i .cap{display:none}
+  .lua .lg-i.big .cap{display:block;opacity:1;transform:none;font-size:13px;padding:26px 14px 12px}
+  .lua .lg-gal .lg-i:nth-child(n+8){display:none}
+  .lua .lg-cols{grid-template-columns:1fr;gap:14px}
+  .lua .lg-col{flex-direction:column}
+  .lua .lg-col figure{aspect-ratio:16/10}
+  .lua .lg-col .body{padding:14px 15px 16px;gap:6px}
+  .lua .lg-col h3{font-size:15.5px}
+  .lua .lg-col p{-webkit-line-clamp:2;font-size:12.5px}
+  .lua .lg-lb button{width:40px;height:40px;font-size:19px}
+}
+.lua .lg-i[hidden]{display:none}
+<!--SPLIT-->
+<section id="field">
+<div class="wrap">
+<div class="eyebrow">Lua Gallery</div>
+<div class="lg-hd">
+<div><h2>수업 현장의 순간들</h2>
+<p class="lead">교실에서, 복지관에서, 매장에서. 루아가 만난 사람들의 표정을 사진으로 남깁니다. 함께한 분들의 얼굴은 모두 가려 두었습니다.</p></div>
+</div>
+<div class="lg-gal">
+<button class="lg-i big" type="button" data-i="1" aria-label="연수를 마치고, 루아 강사진 크게 보기"><img src="https://beautyfuldream.com/assets/lua/2026-12/g01.jpg" alt="연수를 마치고, 루아 강사진 — 평택 청북중학교 교직원 연수" loading="lazy" style="object-position:50% 32%"><span class="cap">연수를 마치고, 루아 강사진</span></button>
+<button class="lg-i" type="button" data-i="2" aria-label="무신사 코디 카드로 보는 골격진단 교구 크게 보기"><img src="https://beautyfuldream.com/assets/lua/2026-12/g03.jpg" alt="무신사 코디 카드로 보는 골격진단 교구 — 평택 청북중학교 교직원 연수" loading="lazy" style="object-position:50% 50%"><span class="cap">무신사 코디 카드로 보는 골격진단 교구</span></button>
+<button class="lg-i" type="button" data-i="3" aria-label="퍼스널컬러 진단 교구 한 세트 크게 보기"><img src="https://beautyfuldream.com/assets/lua/2026-12/g05.jpg" alt="퍼스널컬러 진단 교구 한 세트 — 새날 청소년쉼터 뷰티정서 프로그램" loading="lazy" style="object-position:50% 68%"><span class="cap">퍼스널컬러 진단 교구 한 세트</span></button>
+<button class="lg-i" type="button" data-i="4" aria-label="아이들이 그린 '오늘 내 마음의 날씨' 크게 보기"><img src="https://beautyfuldream.com/assets/lua/2026-12/g09.jpg" alt="아이들이 그린 '오늘 내 마음의 날씨' — 수원 율천고 생명존중 교육" loading="lazy" style="object-position:50% 45%"><span class="cap">아이들이 그린 '오늘 내 마음의 날씨'</span></button>
+<button class="lg-i" type="button" data-i="5" aria-label="손목에 올려보는 컬러 스티커 테스트 크게 보기"><img src="https://beautyfuldream.com/assets/lua/2026-12/g08.jpg" alt="손목에 올려보는 컬러 스티커 테스트 — 남부교육지원청 교사 힐링 특강" loading="lazy" style="object-position:50% 50%"><span class="cap">손목에 올려보는 컬러 스티커 테스트</span></button>
+<button class="lg-i" type="button" data-i="6" aria-label="감정 카드 16종을 함께 펼쳐놓고 크게 보기"><img src="https://beautyfuldream.com/assets/lua/2026-12/g11.jpg" alt="감정 카드 16종을 함께 펼쳐놓고 — 서울여자상업고등학교 컬러테라피" loading="lazy" style="object-position:50% 50%"><span class="cap">감정 카드 16종을 함께 펼쳐놓고</span></button>
+<button class="lg-i" type="button" data-i="7" aria-label="손끝으로 배우는 수업, 영광복지회 크게 보기"><img src="https://beautyfuldream.com/assets/lua/2026-12/g12.jpg" alt="손끝으로 배우는 수업, 영광복지회 — 시각장애인 뷰티정서 프로그램" loading="lazy" style="object-position:50% 45%"><span class="cap">손끝으로 배우는 수업, 영광복지회</span></button>
+<button class="lg-i" type="button" data-i="8" aria-label="거울 앞 1:1 스타일링 코칭 크게 보기"><img src="https://beautyfuldream.com/assets/lua/2026-12/g15.jpg" alt="거울 앞 1:1 스타일링 코칭 — 구로장애인자립생활센터" loading="lazy" style="object-position:50% 50%"><span class="cap">거울 앞 1:1 스타일링 코칭</span></button>
+<button class="lg-i" type="button" data-i="9" aria-label="레드를 고르시던 어르신의 동행쇼핑 크게 보기"><img src="https://beautyfuldream.com/assets/lua/2026-12/g13.jpg" alt="레드를 고르시던 어르신의 동행쇼핑 — 영광복지회 시니어 뷰티정서" loading="lazy" style="object-position:50% 52%"><span class="cap">레드를 고르시던 어르신의 동행쇼핑</span></button>
+<button class="lg-i" type="button" data-i="10" aria-label="수업 전, 교구 세팅이 끝난 강의실 크게 보기" hidden=""><img src="https://beautyfuldream.com/assets/lua/2026-12/g02.jpg" alt="수업 전, 교구 세팅이 끝난 강의실 — 평택 청북중학교 교직원 연수" loading="lazy" style="object-position:50% 60%"><span class="cap">수업 전, 교구 세팅이 끝난 강의실</span></button>
+<button class="lg-i" type="button" data-i="11" aria-label="모둠으로 둘러앉아 함께 보는 진단 크게 보기" hidden=""><img src="https://beautyfuldream.com/assets/lua/2026-12/g04.jpg" alt="모둠으로 둘러앉아 함께 보는 진단 — 평택 청북중학교 교직원 연수" loading="lazy" style="object-position:50% 55%"><span class="cap">모둠으로 둘러앉아 함께 보는 진단</span></button>
+<button class="lg-i" type="button" data-i="12" aria-label="드레이프와 컬러 팬, 그리고 미용 도구 크게 보기" hidden=""><img src="https://beautyfuldream.com/assets/lua/2026-12/g06.jpg" alt="드레이프와 컬러 팬, 그리고 미용 도구 — 새날 청소년쉼터 뷰티정서 프로그램" loading="lazy" style="object-position:50% 62%"><span class="cap">드레이프와 컬러 팬, 그리고 미용 도구</span></button>
+<button class="lg-i" type="button" data-i="13" aria-label="가방에서 꺼내는 컬러 카드 크게 보기" hidden=""><img src="https://beautyfuldream.com/assets/lua/2026-12/g07.jpg" alt="가방에서 꺼내는 컬러 카드 — 남부교육지원청 교사 힐링 특강" loading="lazy" style="object-position:50% 42%"><span class="cap">가방에서 꺼내는 컬러 카드</span></button>
+<button class="lg-i" type="button" data-i="14" aria-label="감정 카드에 마음을 적어보는 시간 크게 보기" hidden=""><img src="https://beautyfuldream.com/assets/lua/2026-12/g10.jpg" alt="감정 카드에 마음을 적어보는 시간 — 수원 율천고 생명존중 교육" loading="lazy" style="object-position:50% 58%"><span class="cap">감정 카드에 마음을 적어보는 시간</span></button>
+<button class="lg-i" type="button" data-i="15" aria-label="미용 도구·드레이프 클로즈업 크게 보기" hidden=""><img src="https://beautyfuldream.com/assets/lua/2026-12/g14.jpg" alt="미용 도구·드레이프 클로즈업 — 새날 청소년쉼터 뷰티정서 프로그램" loading="lazy" style="object-position:50% 50%"><span class="cap">미용 도구·드레이프 클로즈업</span></button>
+</div>
+<div class="lg-foot">
+<p><b>사진 15장</b> · 2026년 10~12월 현장 · 누르면 크게 보여요</p>
+<button class="btn ghost" type="button" data-lb="all">사진 15장 크게 보기</button>
+</div>
+</div>
+</section>
+<section id="column" style="background:var(--panel);border-block:1px solid var(--line)">
+<div class="wrap">
+<div class="eyebrow">Lua Column</div>
+<div class="lg-hd">
+<div><h2>현장에서 시작된 글</h2>
+<p class="lead">수업 중에 나온 질문들을 글로 정리합니다. 읽고 나서 내 얼굴과 내 옷장을 조금 더 다정하게 볼 수 있기를 바라요.</p></div>
+</div>
+<div class="lg-cols">
+<a class="lg-col" href="https://blog.naver.com/dnj282/224382732574" target="_blank" rel="noopener"><figure class="cover"><span class="mk">“</span><div class="lines"><i>맑고 깨끗한 피부 톤</i><i>고급스러운 분위기</i><i>균형 잡힌 얼굴의 라인</i></div><span class="cnote">같은 얼굴, 세 가지 대답</span></figure><div class="body"><span class="tag">뷰티 에세이</span><h3>내 얼굴의 아름다움은 누가 정의할까요?</h3><p>내추럴·아이돌·백화점 아티스트가 같은 얼굴에서 서로 다른 매력을 꼽았어요. 그럼 내 얼굴의 기준은 누구의 것일까요.</p><span class="go">블로그에서 보기</span></div></a>
+<a class="lg-col" href="https://blog.naver.com/dnj282/224385005547" target="_blank" rel="noopener"><figure><img src="https://beautyfuldream.com/assets/lua/2026-12/c02.jpg" alt="V넥 일자 원피스, 스트레이트가 입으면 왜 부해 보일까" loading="lazy" style="object-position:50% 100%"></figure><div class="body"><span class="tag">골격진단 Q&amp;A</span><h3>V넥 일자 원피스, 스트레이트가 입으면 왜 부해 보일까</h3><p>수강생 장바구니에 담긴 화이트 슬립 원피스로 시작한 이야기. 같은 옷이 누구에게는 잘 맞고 누구에게는 어긋나는 이유.</p><span class="go">블로그에서 보기</span></div></a>
+<a class="lg-col" href="https://blog.naver.com/dnj282/224380577161" target="_blank" rel="noopener"><figure><img src="https://beautyfuldream.com/assets/lua/2026-12/c03.jpg" alt="오버핏 자켓, 골격별로 다르게 입는 4가지 방법" loading="lazy" style="object-position:50% 30%"></figure><div class="body"><span class="tag">스타일링 팁</span><h3>오버핏 자켓, 골격별로 다르게 입는 4가지 방법</h3><p>‘오버핏은 내추럴 전유물’이라는 말은 절반만 맞아요. 이너·하의·액세서리로 균형을 잡는 실전 팁.</p><span class="go">블로그에서 보기</span></div></a>
+<a class="lg-col" href="https://blog.naver.com/dnj282/224493234249" target="_blank" rel="noopener"><figure><img src="https://beautyfuldream.com/assets/lua/2026-12/c07.jpg" alt="‘오늘 내 마음의 날씨는?’ — 수원 율천고" loading="lazy" style="object-position:50% 100%"></figure><div class="body"><span class="tag">현장 노트</span><h3>‘오늘 내 마음의 날씨는?’ — 수원 율천고</h3><p>마음을 돌아볼 틈 없는 아이들에게 던진 작은 질문. 색으로 마음을 읽고, 서로의 날씨를 응원한 두 시간.</p><span class="go">블로그에서 보기</span></div></a>
+</div>
+<div class="lg-more"><a class="btn ghost" href="https://blog.naver.com/dnj282/" target="_blank" rel="noopener">루아컬러연구소 블로그 전체 보기</a></div>
+</div>
+</section>
+<div class="lg-lb" id="lgLb" role="dialog" aria-modal="true" aria-label="현장 사진 크게 보기">
+<button class="x" type="button" aria-label="닫기">✕</button>
+<button class="p" type="button" aria-label="이전 사진">‹</button>
+<figure><img alt=""><figcaption><span class="num"></span><br><span class="txt"></span></figcaption></figure>
+<button class="n" type="button" aria-label="다음 사진">›</button>
+</div>
+<script>
+(function(){
+  var D=[{"src":"https://beautyfuldream.com/assets/lua/2026-12/g01.jpg","cap":"연수를 마치고, 루아 강사진","place":"평택 청북중학교 교직원 연수","when":"2026.12","href":"https://blog.naver.com/dnj282/224509098349"},
+{"src":"https://beautyfuldream.com/assets/lua/2026-12/g03.jpg","cap":"무신사 코디 카드로 보는 골격진단 교구","place":"평택 청북중학교 교직원 연수","when":"2026.12","href":"https://blog.naver.com/dnj282/224509098349"},
+{"src":"https://beautyfuldream.com/assets/lua/2026-12/g05.jpg","cap":"퍼스널컬러 진단 교구 한 세트","place":"새날 청소년쉼터 뷰티정서 프로그램","when":"2026.10","href":"https://blog.naver.com/dnj282/224460390556"},
+{"src":"https://beautyfuldream.com/assets/lua/2026-12/g09.jpg","cap":"아이들이 그린 '오늘 내 마음의 날씨'","place":"수원 율천고 생명존중 교육","when":"2026.11","href":"https://blog.naver.com/dnj282/224493234249"},
+{"src":"https://beautyfuldream.com/assets/lua/2026-12/g08.jpg","cap":"손목에 올려보는 컬러 스티커 테스트","place":"남부교육지원청 교사 힐링 특강","when":"2026.11","href":"https://blog.naver.com/dnj282/224497988902"},
+{"src":"https://beautyfuldream.com/assets/lua/2026-12/g11.jpg","cap":"감정 카드 16종을 함께 펼쳐놓고","place":"서울여자상업고등학교 컬러테라피","when":"2026.11","href":"https://blog.naver.com/dnj282/224473778450"},
+{"src":"https://beautyfuldream.com/assets/lua/2026-12/g12.jpg","cap":"손끝으로 배우는 수업, 영광복지회","place":"시각장애인 뷰티정서 프로그램","when":"2026.11","href":"https://blog.naver.com/dnj282/224471035519"},
+{"src":"https://beautyfuldream.com/assets/lua/2026-12/g15.jpg","cap":"거울 앞 1:1 스타일링 코칭","place":"구로장애인자립생활센터","when":"2026.11","href":"https://blog.naver.com/dnj282/224464089605"},
+{"src":"https://beautyfuldream.com/assets/lua/2026-12/g13.jpg","cap":"레드를 고르시던 어르신의 동행쇼핑","place":"영광복지회 시니어 뷰티정서","when":"2026.11","href":"https://blog.naver.com/dnj282/224486522949"},
+{"src":"https://beautyfuldream.com/assets/lua/2026-12/g02.jpg","cap":"수업 전, 교구 세팅이 끝난 강의실","place":"평택 청북중학교 교직원 연수","when":"2026.12","href":"https://blog.naver.com/dnj282/224509098349"},
+{"src":"https://beautyfuldream.com/assets/lua/2026-12/g04.jpg","cap":"모둠으로 둘러앉아 함께 보는 진단","place":"평택 청북중학교 교직원 연수","when":"2026.12","href":"https://blog.naver.com/dnj282/224509098349"},
+{"src":"https://beautyfuldream.com/assets/lua/2026-12/g06.jpg","cap":"드레이프와 컬러 팬, 그리고 미용 도구","place":"새날 청소년쉼터 뷰티정서 프로그램","when":"2026.10","href":"https://blog.naver.com/dnj282/224460390556"},
+{"src":"https://beautyfuldream.com/assets/lua/2026-12/g07.jpg","cap":"가방에서 꺼내는 컬러 카드","place":"남부교육지원청 교사 힐링 특강","when":"2026.11","href":"https://blog.naver.com/dnj282/224497988902"},
+{"src":"https://beautyfuldream.com/assets/lua/2026-12/g10.jpg","cap":"감정 카드에 마음을 적어보는 시간","place":"수원 율천고 생명존중 교육","when":"2026.11","href":"https://blog.naver.com/dnj282/224493234249"},
+{"src":"https://beautyfuldream.com/assets/lua/2026-12/g14.jpg","cap":"미용 도구·드레이프 클로즈업","place":"새날 청소년쉼터 뷰티정서 프로그램","when":"2026.10","href":"https://blog.naver.com/dnj282/224460390556"}];
+  var lb=document.getElementById('lgLb'), im=lb.querySelector('img'), num=lb.querySelector('.num'), txt=lb.querySelector('.txt'), cur=0;
+  function show(i){
+    cur=(i+D.length)%D.length; var d=D[cur];
+    im.src=d.src; im.alt=d.cap; num.textContent=(cur+1)+' / '+D.length;
+    txt.innerHTML=d.cap+' · '+d.place+' · '+d.when+' · <a href="'+d.href+'" target="_blank" rel="noopener">블로그에서 보기</a>';
+  }
+  function open(i){ show(i); lb.classList.add('open'); document.body.style.overflow='hidden'; }
+  function close(){ lb.classList.remove('open'); document.body.style.overflow=''; }
+  document.querySelectorAll('[data-i]').forEach(function(b){ b.addEventListener('click',function(){ open(+b.dataset.i-1); }); });
+  document.querySelectorAll('[data-lb]').forEach(function(b){ b.addEventListener('click',function(){ open(0); }); });
+  lb.querySelector('.x').addEventListener('click',close);
+  lb.querySelector('.p').addEventListener('click',function(){ show(cur-1); });
+  lb.querySelector('.n').addEventListener('click',function(){ show(cur+1); });
+  lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('open')) return;
+    if(e.key==='Escape') close(); if(e.key==='ArrowLeft') show(cur-1); if(e.key==='ArrowRight') show(cur+1);
+  });
+})();
+</script>
