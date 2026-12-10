@@ -522,3 +522,12 @@ td:first-child{color:var(--ink);font-weight:700;white-space:nowrap}
 @media print{
   .site-head,.mobile-cta,.cta-band{display:none}
 }
+
+/* 수료생 강사 활동 */
+.grads{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center}
+.grads__photo{position:relative;border-radius:3px;overflow:hidden;box-shadow:var(--shadow)}
+.grads__photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.grads__cap{position:absolute;left:0;right:0;bottom:0;padding:12px 16px;font-size:13px;color:#fff;background:linear-gradient(transparent,rgba(17,40,46,.72))}
+.grads h2{margin-bottom:14px}
+.grads .steps{margin:22px 0 14px}
+@media (max-width:860px){.grads{grid-template-columns:1fr;gap:28px}}
