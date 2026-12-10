@@ -677,3 +677,7 @@ td:first-child{color:var(--ink);font-weight:700;white-space:nowrap}
   .teacher .tc{justify-content:flex-start;margin-top:6px}
   .teachers__note{text-align:left;margin-top:18px;font-size:12.5px}
 }
+
+/* ---------- 앵커 이동 시 고정 헤더가 섹션 제목을 가리지 않도록 ---------- */
+#director,#teachers{scroll-margin-top:96px}
+@media (max-width:860px){#director,#teachers{scroll-margin-top:124px}}
