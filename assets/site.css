@@ -853,3 +853,81 @@ td:first-child{color:var(--ink);font-weight:700;white-space:nowrap}
 .site-logo span.lg-b{letter-spacing:0;font-weight:400;margin:0 2px}
 .site-logo span.lg-c{font-family:var(--sans);margin:0 0 0 6px}
 @media(max-width:720px){.bhero__logo .c{font-size:11px;letter-spacing:.16em}.bhero__motto{font-size:15px}}
+
+/* ============================================================
+   WARM MAGENTA — 검정 대신 따뜻한 핑크·마젠타 (2026.12.14)
+   ============================================================ */
+:root{--mg-1:#7E1A4D;--mg-2:#A3265F;--mg-3:#C93C79;--mg-4:#E46A9C;--blush:#FFF4F8;--blush-2:#FCE6EF;--pink-soft:#FFD3E5}
+/* 헤더: 밝은 블러시 */
+.site-head{background:rgba(255,248,251,.97);border-bottom:1px solid #F3D9E4}
+.site-logo span.lg-a{color:var(--ink)}
+.site-logo span.lg-b{color:var(--mg-3)}
+.site-logo span.lg-c{color:#8a6a79}
+.site-nav a{color:var(--ink2)}
+.site-nav a:hover,.site-nav a.on{color:var(--mg-2);border-bottom-color:var(--mg-3)}
+.site-call{background:var(--mg-2)}
+.site-call:hover{background:var(--mg-1)}
+@media(max-width:720px){.site-nav a{color:var(--ink2)}}
+/* 히어로: 마젠타 그라데이션 */
+.bhero{background:linear-gradient(115deg,var(--mg-1) 0%,var(--mg-2) 45%,var(--mg-3) 100%)}
+.bhero__photo::after{background:linear-gradient(90deg,var(--mg-2) 0%,rgba(163,38,95,.78) 22%,rgba(163,38,95,.25) 60%,rgba(163,38,95,.08) 100%),linear-gradient(0deg,rgba(126,26,77,.6),rgba(126,26,77,0) 40%)}
+.bhero__logo .b{color:#FFC2DA}
+.bhero__word,.bhero__logo .c{color:#FBE3EC}
+.bhero__motto{color:#fff}
+.bhero__motto::before{background:#FFC2DA}
+.bhero h1 em{color:#FFD3E5}
+.bhero__desc{color:#FCE9F0}
+.bhero__meta{color:#F7D7E4}
+.btn-pink{background:#fff;color:var(--mg-2)}
+.btn-pink:hover{background:var(--blush-2);color:var(--mg-1)}
+.btn-wline{border-color:rgba(255,255,255,.6)}
+/* 신뢰 띠 */
+.tband{background:var(--mg-1);border-top:1px solid rgba(255,255,255,.12)}
+.tband__item{border-right-color:rgba(255,255,255,.14)}
+.tband__item b small{color:#FFC2DA}
+.tband__item span{color:#F4D2E0}
+/* 본문 강조색 */
+.open{border-top-color:var(--mg-3)}
+.open .st{background:var(--mg-2)}
+.open .btn-pink{background:var(--mg-2);color:#fff}
+.open .btn-pink:hover{background:var(--mg-1);color:#fff}
+.road .n{background:var(--mg-2);box-shadow:0 0 0 2px var(--mg-4)}
+.road::before{background:linear-gradient(90deg,var(--mg-3),var(--mg-4))}
+.why .k,.faq summary::after,.faq summary b{color:var(--mg-3)}
+.finder a:hover{border-color:var(--mg-3)}
+.finder .go::after{color:var(--mg-3)}
+/* 강사진 */
+.sec-teach{background:linear-gradient(180deg,var(--blush) 0%,var(--blush-2) 100%)}
+.tgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.tcard{background:#fff;border:1px solid #F1D6E2;border-radius:6px;padding:14px 14px 20px;text-align:center;transition:transform .18s,box-shadow .18s}
+.tcard:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(163,38,95,.12)}
+.tcard__ph{position:relative;aspect-ratio:1/1;border-radius:4px;overflow:hidden;background:linear-gradient(135deg,#FCE6EF,#F6CFE0);display:grid;place-items:center}
+.tcard__ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tcard__init{font-size:26px;font-weight:800;color:var(--mg-2);letter-spacing:.04em}
+.tcard__name{font-size:18px;font-weight:800;margin:16px 0 8px;color:var(--ink)}
+.tcard__name small{font-size:13px;font-weight:600;color:var(--ink3)}
+.tcard__tags{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.tcard__tags span{font-size:12px;font-weight:600;color:var(--mg-2);background:var(--blush);border:1px solid #F1D6E2;padding:4px 10px;border-radius:999px}
+.tcard--soon{background:rgba(255,255,255,.55);border-style:dashed}
+.tcard--soon .tcard__ph{background:repeating-linear-gradient(45deg,#FCEFF4 0 10px,#F9E6EE 10px 20px)}
+.tcard--soon .tcard__init{font-size:40px;font-weight:300;color:var(--mg-4)}
+.tcard--soon .tcard__name{color:var(--ink3);font-size:15.5px}
+.tcard--soon .tcard__tags span{color:var(--ink3);background:#fff}
+@media(max-width:1080px){.tgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tcard__name{font-size:16px}}
+/* CTA · 푸터 · 서브 헤더 */
+.cta-band{background:linear-gradient(120deg,var(--mg-1) 0%,var(--mg-2) 55%,var(--mg-3) 100%)}
+.cta-band::before{background:radial-gradient(circle,rgba(255,210,230,.25),rgba(255,210,230,0) 68%)}
+.cta-band .btn-gold{background:#fff;color:var(--mg-2);box-shadow:none}
+.site-foot{background:#5E1639;color:#F0D3DF}
+.site-foot a{color:#FBE6EE}
+.site-foot a:hover{color:#fff}
+.site-foot__brand .en,.site-foot .col h4{color:#FFC2DA}
+.site-foot__brand p{color:#E3BACB}
+.site-foot .copy{color:#D7A9BC;border-top-color:rgba(255,255,255,.14)}
+.page-head{background:linear-gradient(120deg,var(--mg-1) 0%,var(--mg-2) 55%,var(--mg-3) 100%)}
+.page-head .eyebrow{color:#FFC2DA}
+.page-head .sub{color:#FCE6EF}
+.sec-navy{background:linear-gradient(120deg,var(--mg-1),var(--mg-2))}
+.mobile-cta{background:rgba(255,248,251,.97);border-top-color:#F3D9E4}
+.mobile-cta .apply{background:var(--mg-2)}
