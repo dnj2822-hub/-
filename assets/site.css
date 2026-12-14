@@ -994,3 +994,15 @@ td:first-child{color:var(--ink);font-weight:700;white-space:nowrap}
 .mobile-cta .call{background:#fff;color:var(--pk-d);border:1px solid var(--line-2)}
 .mobile-cta .call svg{fill:var(--pk-d)}
 .mobile-cta .apply{background:var(--pk)}
+
+/* ============ 색상 조정: 와인로즈 → 조금 더 핑크 (로즈핑크, 2026.12.14) ============ */
+:root{--pk:#B4466F;--pk-d:#963659;--pk-bg:#FCF2F6;--pink:#B4466F;--pink-soft:#ECB3C9;
+--teal:#B4466F;--teal-btn:#B4466F;--teal-dark:#963659;--teal-ink:#963659;--teal-light:#ECB3C9;
+--mint:#F8E7EE;--mint-2:#FCF2F6;--ice:#FCF5F8;--ice-2:#F8ECF1;--line:#F2E4EA;--line-2:#E8CFDA;--black:#B4466F}
+.site-logo span.lg-b{color:#C9507F}
+.bhero__logo .b{color:#F7BFD5}
+.bhero .btn-pink{color:#963659}
+.open .st,.road .n{background:#B4466F}
+.road .n{box-shadow:0 0 0 2px #ECB3C9}
+.road::before{background:linear-gradient(90deg,#B4466F,#ECB3C9)}
+.tband__item b small,.why .k{color:#B4466F}
