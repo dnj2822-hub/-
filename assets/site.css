@@ -973,3 +973,24 @@ td:first-child{color:var(--ink);font-weight:700;white-space:nowrap}
 .cgrid figcaption b{color:var(--pk-d)}
 @media(max-width:1080px){.cgrid{grid-template-columns:repeat(2,1fr)}}
 .tcard__sub{font-size:12.5px;color:var(--ink3);margin:-4px 0 10px;line-height:1.5}
+
+/* ============ 최종 색상: A 와인로즈 (2026.12.14) — 카카오 버튼은 노란색 유지 ============ */
+:root{--pk:#8A3A48;--pk-d:#6E2A37;--pk-bg:#F8F1F2;--pink:#8A3A48;--pink-soft:#D9A9B2;
+--teal:#8A3A48;--teal-btn:#8A3A48;--teal-dark:#6E2A37;--teal-ink:#6E2A37;--teal-light:#D9A9B2;
+--mint:#F3E8EA;--mint-2:#F8F1F2;--ice:#F8F1F2;--ice-2:#F3E8EA;--line:#EEE3E5;--line-2:#E0CCD0;--black:#8A3A48}
+.site-logo span.lg-b{color:#B04A60}
+.bhero__logo .b{color:#D9A9B2}
+.bhero__pill{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.55);backdrop-filter:blur(6px);font-weight:600;letter-spacing:.02em}
+.bhero .btn-pink{background:#fff;color:#6E2A37}
+.bhero .btn-pink:hover{background:#F8F1F2}
+.bhero__motto em{color:#F3E3B0}
+.open .st,.road .n{background:#8A3A48}
+.road .n{box-shadow:0 0 0 2px #D9A9B2}
+.road::before{background:linear-gradient(90deg,#8A3A48,#D9A9B2)}
+.tband__item b small{color:#8A3A48}
+.why .k{color:#8A3A48}
+.bhero .btn-kakao{background:#FEE500;color:#191919;border:0}
+.bhero .btn-kakao:hover{background:#F5D900}
+.mobile-cta .call{background:#fff;color:var(--pk-d);border:1px solid var(--line-2)}
+.mobile-cta .call svg{fill:var(--pk-d)}
+.mobile-cta .apply{background:var(--pk)}
