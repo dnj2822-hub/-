@@ -1052,3 +1052,20 @@ td:first-child{color:var(--ink);font-weight:700;white-space:nowrap}
 .voice figcaption{font-size:13px;font-weight:600;color:var(--pk-d)}
 @media(max-width:1080px){.voices{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:720px){.voices{grid-template-columns:1fr;gap:10px}.voice{padding:20px}.voice blockquote{font-size:16px}}
+
+/* 학원 소식 (2026.12.30) */
+.ncards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{display:block;color:var(--ink)}
+.ncard img{width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+.ncard span{display:block;margin-top:12px;font-size:13px;font-weight:700;color:var(--pk-d)}
+.ncard b{display:block;margin-top:3px;font-size:17px;line-height:1.5;word-break:keep-all}
+.news{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:48px;align-items:center;padding:44px 0;border-top:1px solid var(--line-2);scroll-margin-top:110px}
+.news:first-child{border-top:0;padding-top:0}
+.news img{width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+.news__tag{font-size:14px;font-weight:700;color:var(--pk-d);margin:0 0 6px}
+.news h2{font-size:28px;margin:0 0 14px;word-break:keep-all}
+@media(max-width:720px){
+  .ncards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px}
+  .ncard{flex:0 0 72%;scroll-snap-align:start}
+  .news{grid-template-columns:1fr;gap:20px;padding:34px 0}.news h2{font-size:23px}
+}
