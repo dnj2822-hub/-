@@ -1044,3 +1044,11 @@ td:first-child{color:var(--ink);font-weight:700;white-space:nowrap}
 .pass__card li span{font-size:13.5px;color:var(--ink3)}
 .cgrid img{aspect-ratio:1/1;height:auto}
 @media(max-width:720px){.pass{grid-template-columns:1fr;gap:12px}}
+
+/* 수강생 설문 후기 (2026.12.30) */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.voice{margin:0;padding:24px;background:var(--pk-bg);border-radius:8px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.voice blockquote{margin:0;padding:0;border:0;background:none;font-size:17px;font-weight:700;line-height:1.6;color:var(--ink);word-break:keep-all;font-style:normal}
+.voice figcaption{font-size:13px;font-weight:600;color:var(--pk-d)}
+@media(max-width:1080px){.voices{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.voices{grid-template-columns:1fr;gap:10px}.voice{padding:20px}.voice blockquote{font-size:16px}}
