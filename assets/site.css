@@ -760,7 +760,7 @@ td:first-child{color:var(--ink);font-weight:700;white-space:nowrap}
 .finder .go::after{content:" →";color:var(--pink)}
 
 /* 이번 달 개강 */
-.opens{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.opens{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .open{background:#fff;border:1px solid var(--line);border-top:3px solid var(--pink);border-radius:4px;padding:24px 22px;display:flex;flex-direction:column}
 .open .st{display:inline-block;align-self:flex-start;font-size:11.5px;font-weight:800;color:#fff;background:var(--black);padding:4px 10px;border-radius:999px;margin-bottom:14px;letter-spacing:.04em}
 .open h3{font-size:17.5px;line-height:1.45;margin-bottom:12px}
