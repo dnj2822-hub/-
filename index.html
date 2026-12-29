@@ -114,6 +114,25 @@
   </div>
 </section>
 
+<section class="sec quick" id="quick">
+  <div class="wrap">
+    <div class="sec-head sec-head--center">
+      <p class="eyebrow">Quick Consulting</p>
+      <h2>세 가지만 고르면 문의 문자가 완성돼요</h2>
+      <p>무엇부터 물어봐야 할지 몰라도 괜찮습니다. 고른 내용은 이 홈페이지에 저장되지 않습니다.</p>
+    </div>
+    <form class="quick__box" onsubmit="return false">
+      <fieldset><legend><b>1</b>왜 배우고 싶으세요?</legend><div class="quick__opts"><label><input type="radio" name="q1" value="국가자격증 취득"><span>국가자격증 취득</span></label><label><input type="radio" name="q1" value="취업 준비"><span>취업 준비</span></label><label><input type="radio" name="q1" value="샵 창업"><span>샵 창업</span></label><label><input type="radio" name="q1" value="실무 기술 추가"><span>실무 기술 추가</span></label><label><input type="radio" name="q1" value="아직 고민 중"><span>아직 고민 중</span></label></div></fieldset>
+      <fieldset><legend><b>2</b>관심 있는 과정은요?</legend><div class="quick__opts"><label><input type="radio" name="q2" value="헤어"><span>헤어</span></label><label><input type="radio" name="q2" value="피부"><span>피부</span></label><label><input type="radio" name="q2" value="메이크업"><span>메이크업</span></label><label><input type="radio" name="q2" value="네일"><span>네일</span></label><label><input type="radio" name="q2" value="퍼스널컬러"><span>퍼스널컬러</span></label><label><input type="radio" name="q2" value="왁싱"><span>왁싱</span></label><label><input type="radio" name="q2" value="추천받고 싶어요"><span>추천받고 싶어요</span></label></div></fieldset>
+      <fieldset><legend><b>3</b>내일배움카드가 있으세요?</legend><div class="quick__opts"><label><input type="radio" name="q3" value="있어요"><span>있어요</span></label><label><input type="radio" name="q3" value="아직 없어요"><span>아직 없어요</span></label><label><input type="radio" name="q3" value="잘 모르겠어요"><span>잘 모르겠어요</span></label></div></fieldset>
+      <p class="quick__msg" id="quickMsg" aria-live="polite">위에서 골라 주시면 여기에 문자 내용이 만들어집니다.</p>
+      <div class="quick__btns"><a class="btn btn-pink" id="quickSms" href="sms:01056742836">문자로 상담 요청하기</a><button class="btn btn-line" type="button" id="quickCopy">내용 복사하기</button></div>
+      <p class="note">문자는 직접 확인하고 보내실 수 있습니다. PC에서는 내용을 복사해 카카오톡 채널에 붙여 넣거나 02-854-1113으로 전화해 주세요.</p>
+    </form>
+  </div>
+</section>
+
+
 <section class="sec">
   <div class="wrap">
     <div class="row-between">
@@ -305,16 +324,6 @@
         <div class="tcard__ph"><span class="tcard__init">민채</span><img src="assets/teachers/kim-minchae.jpg" alt="김민채 강사" loading="lazy" onerror="this.remove()"></div>
         <p class="tcard__name">김민채 <small>강사</small></p>
         <div class="tcard__tags"><span>피부 자격증</span></div>
-      </article>
-      <article class="tcard tcard--soon">
-        <div class="tcard__ph"><span class="tcard__init">+</span></div>
-        <p class="tcard__name">강사 소개 준비 중</p>
-        <div class="tcard__tags"><span>곧 공개됩니다</span></div>
-      </article>
-      <article class="tcard tcard--soon">
-        <div class="tcard__ph"><span class="tcard__init">+</span></div>
-        <p class="tcard__name">강사 소개 준비 중</p>
-        <div class="tcard__tags"><span>곧 공개됩니다</span></div>
       </article>
     </div>
     <p class="note" style="text-align:center;margin-top:26px">과목별 담당 강사와 시간표는 상담에서 안내해 드립니다. · <a class="more" href="about/#teachers">학원 소개에서 더 보기</a></p>
@@ -569,13 +578,23 @@
 
 <nav class="mobile-cta" aria-label="빠른 상담">
   <a class="call" href="tel:028541113"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4.5c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1l-2.3 1.8z"/></svg>전화 상담</a>
-  <a class="apply" href="contact/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4a2 2 0 00-2 2v18l4-4h14a2 2 0 002-2V4a2 2 0 00-2-2zm-3 10H7v-2h10v2zm0-4H7V6h10v2z"/></svg>수강·방문 문의</a>
+  <a class="kakao" href="https://pf.kakao.com/_bxezxoG/chat" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4C6.9 4 3 7.1 3 11c0 2.5 1.7 4.700 4.200 5.900l-.9 3.300c-.1.300.2.500.5.300l3.900-2.600c.4 0 .9.1 1.300.1 5.100 0 9-3.100 9-7S17.100 4 12 4z"/></svg>카톡 상담</a>
+  <a class="apply" href="#quick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4a2 2 0 00-2 2v18l4-4h14a2 2 0 002-2V4a2 2 0 00-2-2zm-3 10H7v-2h10v2zm0-4H7V6h10v2z"/></svg>빠른 문의</a>
 </nav>
 
 <script>
 (function(){var t=new Date(Date.now()+9*36e5).toISOString().slice(0,10),n=0,a=document.querySelectorAll("[data-start]");
 a.forEach(function(e){if(e.getAttribute("data-start")<t){e.style.display="none"}else{n++}});
 if(a.length&&!n){var o=document.querySelector(".opens");if(o){o.innerHTML='<p>다음 개강 일정은 전화 02-854-1113으로 안내해 드립니다.</p>'}}})();
+</script>
+<script>
+(function(){var f=document.querySelector(".quick__box");if(!f)return;var m=document.getElementById("quickMsg"),a=document.getElementById("quickSms"),c=document.getElementById("quickCopy"),t="";
+function v(n){var e=f.querySelector('input[name="'+n+'"]:checked');return e?e.value:""}
+f.addEventListener("change",function(){var p=[];if(v("q1"))p.push("목적: "+v("q1"));if(v("q2"))p.push("관심 과정: "+v("q2"));if(v("q3"))p.push("내일배움카드: "+v("q3"));
+t="안녕하세요, 홈페이지 보고 상담 문의드립니다.\n"+p.join("\n");m.textContent=t;a.href="sms:01056742836?&body="+encodeURIComponent(t)});
+c.addEventListener("click",function(){if(!t){m.textContent="먼저 위에서 하나 이상 골라 주세요.";return}
+if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){c.textContent="복사했어요"},function(){c.textContent="길게 눌러 복사해 주세요"})}else{c.textContent="길게 눌러 복사해 주세요"}
+setTimeout(function(){c.textContent="내용 복사하기"},2500)})})();
 </script>
 </body>
 </html>
