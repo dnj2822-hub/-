@@ -1032,3 +1032,15 @@ td:first-child{color:var(--ink);font-weight:700;white-space:nowrap}
   .mobile-cta{gap:7px}
   .mobile-cta a{font-size:13.5px;gap:5px;padding:14px 4px;white-space:nowrap}
 }
+
+/* 합격 소식 (2026.12.30) */
+.pass{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.pass__card{background:#fff;border:1px solid var(--line-2);border-top:3px solid var(--pk);border-radius:6px;padding:24px 24px 16px}
+.pass__sub{margin:0 0 4px;font-size:13px;font-weight:700;color:var(--pk-d)}
+.pass__card h3{font-size:20px;margin:0 0 12px}
+.pass__card ul{list-style:none;margin:0;padding:0}
+.pass__card li{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-top:1px solid var(--line)}
+.pass__card li b{font-size:17px;color:var(--ink)}
+.pass__card li span{font-size:13.5px;color:var(--ink3)}
+.cgrid img{aspect-ratio:1/1;height:auto}
+@media(max-width:720px){.pass{grid-template-columns:1fr;gap:12px}}
