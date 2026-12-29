@@ -680,8 +680,8 @@ td:first-child{color:var(--ink);font-weight:700;white-space:nowrap}
 }
 
 /* ---------- 앵커 이동 시 고정 헤더가 섹션 제목을 가리지 않도록 ---------- */
-#director,#teachers{scroll-margin-top:96px}
-@media (max-width:860px){#director,#teachers{scroll-margin-top:124px}}
+#director,#director-lee,#teachers{scroll-margin-top:96px}
+@media (max-width:860px){#director,#director-lee,#teachers{scroll-margin-top:124px}}
 
 /* ---------- 2026-12 학원 둘러보기 · 국비 과정표 ---------- */
 .fac-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:210px;gap:10px}
