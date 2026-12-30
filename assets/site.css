@@ -1115,3 +1115,11 @@ td:first-child{color:var(--ink);font-weight:700;white-space:nowrap}
 @media(min-width:721px){.tband__inner{grid-template-columns:repeat(4,1fr)}}
 .fac-grid img[src$="fac-info.jpg"]{transform:scale(1.1)}
 @media(max-width:720px){.sec{padding-top:48px;padding-bottom:48px}}
+
+/* 첫 화면 아래 바로가기 */
+.qnav{background:#fff;border-bottom:1px solid var(--line)}
+.qnav__in{max-width:760px;margin:0 auto;padding:18px 10px;display:grid;grid-template-columns:repeat(5,1fr)}
+.qnav a{display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--ink);font-size:14.5px;font-weight:700;letter-spacing:-.03em;white-space:nowrap}
+.qnav svg{width:52px;height:52px;padding:13px;border-radius:50%;background:var(--pk-bg);fill:none;stroke:var(--pk-d);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.passline{margin:0 0 16px}
+@media(max-width:720px){.qnav a{font-size:13px}.qnav svg{width:48px;height:48px;padding:12px}}
